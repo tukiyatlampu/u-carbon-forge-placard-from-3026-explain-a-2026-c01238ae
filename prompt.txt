@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae ("Placard from 3026: Explain a 2026 Household Object to Future Archaeologists", $2, free, deadline 2 Dec 2026 21:00 WIB).
+
+Gate from the kit (competition.yaml): one sentence, 1 to 280 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) a true single-sentence museum wall card, deadpan and funny, explaining an ordinary 2026 household object to future archaeologists; (2) wit that lands unannounced; (3) specificity — concrete particulars of a real object, how it was used; (4) deadpan realism, flat official voice, never winks; (5) economy, one sentence, no bolted-on second thought.
+
+Entry (132 chars, one sentence): "The Ring video doorbell (2026) used a 1080p camera to allow occupants to inspect visitors before deciding whether they were at home."
+
+Approach: a real 2026 object (Ring doorbell, 1080p) in flat curatorial voice throughout; the joke is inside the stated purpose — occupants deciding whether they were at home. Drafted by gpt-6.1-sol Mode MAX, judged 86/100 as harsh critic; fix: the Martha Stewart inference exposed the joke-writing behind the official voice, replaced with the doorbell card.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
