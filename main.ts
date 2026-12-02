@@ -16,6 +16,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 132 characters, written verbatim to /output/entry.txt.
 const LINE =
   "The Ring video doorbell (2026) used a 1080p camera to allow occupants to inspect visitors before deciding whether they were at home.";
 
